@@ -1,0 +1,14 @@
+﻿{
+    "provider":  "OpenAI Codex",
+    "session_id":  "01a20806-a709-7620-8e25-1e42c9e25d1f",
+    "log_path":  "C:\\DevWork\\_workspace\\sessions\\agent_session_openai_codex_01a20806-a70_20261123_125014.md",
+    "project_status":  "unresolved",
+    "project_name":  "UNRESOLVED",
+    "project_root":  "",
+    "project_source":  "outside_workspace",
+    "binding_version":  1,
+    "binding_updated_at":  "",
+    "prompt_count":  2,
+    "created_at":  "2026-11-23T12:50:14.9239472+02:00",
+    "updated_at":  "2026-11-23T12:57:25.4095882+02:00"
+}
