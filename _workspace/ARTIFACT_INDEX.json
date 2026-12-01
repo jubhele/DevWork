@@ -11,10 +11,10 @@
                                             "path":  "_workspace\\sessions",
                                             "metric":  {
                                                            "exists":  true,
-                                                           "files":  137,
-                                                           "bytes":  473089,
+                                                           "files":  139,
+                                                           "bytes":  477054,
                                                            "oldest":  "2026-07-10T15:25:04.0231230Z",
-                                                           "latest":  "2026-11-03T08:16:20.6055560Z"
+                                                           "latest":  "2026-12-01T06:23:41.7032626Z"
                                                        }
                                         }
                                     ],
@@ -47,10 +47,10 @@
                                         "path":  "_workspace\\temp",
                                         "metric":  {
                                                        "exists":  true,
-                                                       "files":  271,
-                                                       "bytes":  1096549,
+                                                       "files":  273,
+                                                       "bytes":  1097672,
                                                        "oldest":  "2026-05-22T02:56:46.2853814Z",
-                                                       "latest":  "2026-11-03T20:07:42.6003091Z"
+                                                       "latest":  "2026-11-30T10:15:26.8772366Z"
                                                    }
                                     }
                                 ],

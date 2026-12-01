@@ -5,10 +5,10 @@ Schema: 1.0
 
 | Kind | Locations | Files | Size (MB) | Latest |
 |------|-----------|------:|----------:|--------|
-| sessions | `_workspace\sessions` | 137 | 0.45 | 2026-11-03T08:16:20.6055560Z |
+| sessions | `_workspace\sessions` | 139 | 0.45 | 2026-12-01T06:23:41.7032626Z |
 | artifacts | `_workspace\artifacts` | 0 | 0 | - |
 | archive | `_workspace\archive` | 0 | 0 | - |
-| temp | `_workspace\temp` | 271 | 1.05 | 2026-11-03T20:07:42.6003091Z |
+| temp | `_workspace\temp` | 273 | 1.05 | 2026-11-30T10:15:26.8772366Z |
 | logs | `_workspace\logs` | 0 | 0 | - |
 | backups | `_workspace\_backups` | 18 | 0.24 | 2026-10-02T08:17:42.2453386Z |
 
